@@ -1,0 +1,588 @@
+{
+  "users": {
+    "test1": {
+      "salt": "3622cf048b32e1b66f00f2295e25887f",
+      "passwordHash": "8ff85990d42b91be5dd5a02404ec8ce4a3dd2d7283c52c93cb4b56f3c1896cd4",
+      "version": 1
+    },
+    "test2": {
+      "salt": "cc9801fea8ab91705718e5afcdecfc1a",
+      "passwordHash": "2674c9506a187ad468cad0da9bb9fe4cf0c779ff023cfac8d002225e79dc87b8",
+      "version": 1
+    },
+    "test3": {
+      "salt": "2e0aeaef905578abcdd1702987c81099",
+      "passwordHash": "3eecb04e234b1d3cd26265eea8277533d4ed9b259bcf2532a5879c6df8e59ed3",
+      "version": 1
+    },
+    "test4": {
+      "salt": "7b60c8dee1795b73371f2c64e2664921",
+      "passwordHash": "f9d78327f750727d12d8e1278085d1b0f1334152d0b8f52048f3dff656fbf0d6",
+      "version": 1
+    },
+    "test5": {
+      "salt": "d0ef7fa2b5e2ebccd888e07cecab6409",
+      "passwordHash": "467e1761b51fb7f54cf5baca3273afa4f8a217526b1e13ea456662b0e423d43a",
+      "version": 1
+    },
+    "test6": {
+      "salt": "9c2474e8f29b17eff3ae73c72b021f07",
+      "passwordHash": "b06604f05625676fa262345eb6c7b55d04e83510daef2be5aba9fd1085f4b1e8",
+      "version": 1
+    },
+    "test7": {
+      "salt": "9a09d280a6f75911ffce1f40de5538ef",
+      "passwordHash": "b1af63fbb5df79fb3cba914a89e5116f3b40fb40545c781c38b3515d7cc16854",
+      "version": 1
+    }
+  },
+  "progress": {
+    "test1": 3974,
+    "test2": 1356132,
+    "test3": 40000,
+    "test4": 221278,
+    "test5": 1863,
+    "test6": 800,
+    "test7": 151695
+  },
+  "adminLock": {
+    "attempts": 0,
+    "lockUntil": 0
+  },
+  "suspiciousEvents": [
+    {
+      "at": 1771524827527,
+      "username": "test1",
+      "ip": "127.0.0.1",
+      "reason": "progress_min_interval",
+      "details": "4ms"
+    },
+    {
+      "at": 1771525059510,
+      "username": "test1",
+      "ip": "127.0.0.1",
+      "reason": "invalid_progress_amount",
+      "details": "999999"
+    },
+    {
+      "at": 1771526319189,
+      "username": "test3",
+      "ip": "192.168.100.3",
+      "reason": "progress_min_interval",
+      "details": "1ms"
+    }
+  ],
+  "transfers": [
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 1000,
+      "at": 1771660433827
+    },
+    {
+      "from": "test1",
+      "to": "test3",
+      "amount": 100,
+      "at": 1771660449162
+    },
+    {
+      "from": "test1",
+      "to": "test4",
+      "amount": 1000,
+      "at": 1771660457010
+    },
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 200,
+      "at": 1771660462465
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 100,
+      "at": 1771660487779
+    },
+    {
+      "from": "test2",
+      "to": "test4",
+      "amount": 50,
+      "at": 1771660501104
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 100,
+      "at": 1771660922915
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 100,
+      "at": 1771660925288
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 100,
+      "at": 1771660927088
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 300,
+      "at": 1771660934438
+    },
+    {
+      "from": "test2",
+      "to": "test6",
+      "amount": 500,
+      "at": 1771660938320
+    },
+    {
+      "from": "test2",
+      "to": "test6",
+      "amount": 100,
+      "at": 1771660940861
+    },
+    {
+      "from": "test2",
+      "to": "test6",
+      "amount": 200,
+      "at": 1771660943439
+    },
+    {
+      "from": "test2",
+      "to": "test3",
+      "amount": 300,
+      "at": 1771660946958
+    },
+    {
+      "from": "test1",
+      "to": "test3",
+      "amount": 1500,
+      "at": 1771661413678
+    },
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 100,
+      "at": 1771661735743
+    },
+    {
+      "from": "test3",
+      "to": "test4",
+      "amount": 220000,
+      "at": 1771663423653
+    },
+    {
+      "from": "test3",
+      "to": "test4",
+      "amount": 100,
+      "at": 1771663944921
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 1,
+      "at": 1771664192790
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 1,
+      "at": 1771664195555
+    },
+    {
+      "from": "test2",
+      "to": "test1",
+      "amount": 117000,
+      "at": 1771664747695
+    },
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 124118,
+      "at": 1771684626163
+    },
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 1123116,
+      "at": 1771684641128
+    },
+    {
+      "from": "test1",
+      "to": "test2",
+      "amount": 1537,
+      "at": 1771684681110
+    }
+  ],
+  "globalChat": [
+    {
+      "id": "633b9e468f567bfe3e18",
+      "username": "test1",
+      "text": "Здравейте",
+      "at": 1771679025959
+    },
+    {
+      "id": "ef59d15c3cd6a8062bba",
+      "username": "test2",
+      "text": "Здраве тест1",
+      "at": 1771679078989
+    },
+    {
+      "id": "d6b5e6773621f44e3ca7",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679096198
+    },
+    {
+      "id": "46ee05340f67f4c7d7f3",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679097635
+    },
+    {
+      "id": "2fd0b00ce56d20433e86",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679098664
+    },
+    {
+      "id": "c356fe0f82af84ce0c87",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679099275
+    },
+    {
+      "id": "57ce2d55cd2ead68f44a",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679099837
+    },
+    {
+      "id": "06a12948c998a501ec74",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679100426
+    },
+    {
+      "id": "cee1c3e18ca513371fd8",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679100993
+    },
+    {
+      "id": "73b421abde830676d5e7",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679101607
+    },
+    {
+      "id": "73cb8b58153151e133fb",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679102181
+    },
+    {
+      "id": "50fd03c596bd1837b21c",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679102786
+    },
+    {
+      "id": "158fd1f01bec8c18e9b4",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679103368
+    },
+    {
+      "id": "78e7433ee62bc5cb31f2",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679103913
+    },
+    {
+      "id": "f3cccd6654ae2d6362a3",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679104457
+    },
+    {
+      "id": "5af98074b6d9098f6a75",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679105042
+    },
+    {
+      "id": "00ca7438c9a2658d8bff",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679105538
+    },
+    {
+      "id": "10615ec1c9f01b4578da",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679105984
+    },
+    {
+      "id": "0c171e3539649adb6d0c",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679106295
+    },
+    {
+      "id": "957c02f9d93571f0e1bc",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679106671
+    },
+    {
+      "id": "65c30f80dfa75e2f340d",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679107076
+    },
+    {
+      "id": "1fe2c8bb6da02ad216c4",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679107448
+    },
+    {
+      "id": "868dba285f4b7d328c7d",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679107780
+    },
+    {
+      "id": "bae0cd635dd927076b32",
+      "username": "test1",
+      "text": "12",
+      "at": 1771679108098
+    },
+    {
+      "id": "b774e6cd9a511fcef0e5",
+      "username": "test2",
+      "text": "Здравей",
+      "at": 1771679199120
+    },
+    {
+      "id": "72d86d52ae5736023e36",
+      "username": "test1",
+      "text": "няттфтяфсгжэскдѝахждхсьгжсдяихждсугюжнюаихгзмйнгшчзтжюхфзчнтгзѝтгфнмѝфждсѝфхмнждѝгжхфѝяягждсмѝхжмюигфдсѝхдсжхфюяксжугяфжисдфгюдсжфѝсквжгсдуюгжмдсюгжюгждсюмгжсдмгьсджфгжмдсьвгжьгсди",
+      "at": 1771679274564
+    },
+    {
+      "id": "2f920ad5f3bccf27c60f",
+      "username": "test2",
+      "text": "Здравей",
+      "at": 1771679567868
+    },
+    {
+      "id": "7018e08fe10875b8b516",
+      "username": "test1",
+      "text": "dzzd",
+      "at": 1771680648954
+    },
+    {
+      "id": "d6e30b21f6b7d77ba8f4",
+      "username": "test1",
+      "text": "към всички",
+      "at": 1771682190348
+    },
+    {
+      "id": "928593c566bc25a3cab1",
+      "username": "test2",
+      "text": "Хеййй",
+      "at": 1771682211789
+    }
+  ],
+  "privateMessages": [
+    {
+      "id": "8e9ab74f3f56c79d9ab5",
+      "from": "test1",
+      "to": "test2",
+      "text": "Здравей",
+      "at": 1771680893744
+    },
+    {
+      "id": "d96f851029a9aa7bf6e1",
+      "from": "test2",
+      "to": "test1",
+      "text": "Здрасти",
+      "at": 1771680942818
+    },
+    {
+      "id": "4452242fd616fc54c5df",
+      "from": "test2",
+      "to": "test1",
+      "text": "Йфйдифккгкфифбйеифиеиейфийр",
+      "at": 1771680974256
+    },
+    {
+      "id": "a36ceb0763598c22dc47",
+      "from": "test2",
+      "to": "test1",
+      "text": "Dgcg",
+      "at": 1771681148339
+    },
+    {
+      "id": "7f84694f1948dbae468f",
+      "from": "test2",
+      "to": "test1",
+      "text": "Хей",
+      "at": 1771682083685
+    },
+    {
+      "id": "3659e6310aa556dc5168",
+      "from": "test2",
+      "to": "test3",
+      "text": "Здраве тест 3",
+      "at": 1771682232264
+    },
+    {
+      "id": "0fc7b824041963f72498",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682266002
+    },
+    {
+      "id": "1e862008b8e6fd007624",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682266453
+    },
+    {
+      "id": "a174fbd2baa0a54f3faf",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682266929
+    },
+    {
+      "id": "1b13671fb8990759af5d",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682267296
+    },
+    {
+      "id": "6489229664309e69dbef",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682267656
+    },
+    {
+      "id": "0dc9ae9c0a0ccf1e9181",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682268024
+    },
+    {
+      "id": "fe9929baae986d422585",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682268392
+    },
+    {
+      "id": "9215cdcebdfc27ca1fda",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682268848
+    },
+    {
+      "id": "c6e234a59244ee497c74",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682269248
+    },
+    {
+      "id": "15ead5c88434f3512ba5",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682269713
+    },
+    {
+      "id": "d6523ac5ee738cd2a2f8",
+      "from": "test1",
+      "to": "test2",
+      "text": ",у",
+      "at": 1771682270192
+    },
+    {
+      "id": "a8fc77566f25c3d19858",
+      "from": "test2",
+      "to": "test1",
+      "text": "Gshshd",
+      "at": 1771683013985
+    },
+    {
+      "id": "f31507909c17abf11689",
+      "from": "test2",
+      "to": "test1",
+      "text": "Ft yyt",
+      "at": 1771683023539
+    },
+    {
+      "id": "b0d136f18fe6b51c0353",
+      "from": "test2",
+      "to": "test1",
+      "text": "Hshhdh",
+      "at": 1771683059606
+    },
+    {
+      "id": "5d7f2da42dcf25b4c8e4",
+      "from": "test2",
+      "to": "test1",
+      "text": "Ueueury",
+      "at": 1771683064049
+    },
+    {
+      "id": "c215f4159664a1418e2b",
+      "from": "test2",
+      "to": "test1",
+      "text": "Glykti",
+      "at": 1771683097408
+    },
+    {
+      "id": "767f926de322a605f9bb",
+      "from": "test2",
+      "to": "test1",
+      "text": "Hey",
+      "at": 1771683278136
+    },
+    {
+      "id": "6ed0800a50f157cf52af",
+      "from": "test1",
+      "to": "test2",
+      "text": "здравей",
+      "at": 1771683307311
+    },
+    {
+      "id": "c33576eb05637d89107e",
+      "from": "test1",
+      "to": "test2",
+      "text": "😀",
+      "at": 1771684726013
+    }
+  ],
+  "privateChatReads": {
+    "test1": {
+      "test2": 1771683278136
+    },
+    "test2": {
+      "test1": 1771683307311
+    }
+  }
+}

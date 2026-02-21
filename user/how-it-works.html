@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Как работи Clicker</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #0f1522;
+      color: #e8eef5;
+      line-height: 1.55;
+    }
+    .shell {
+      width: min(940px, 92vw);
+      margin: 24px auto;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-sizing: border-box;
+    }
+    h1 {
+      margin: 0 0 10px;
+      color: #ffb347;
+    }
+    h2 {
+      margin-top: 18px;
+      margin-bottom: 6px;
+      color: #ffd08a;
+      font-size: 20px;
+    }
+    p, li {
+      margin: 0 0 8px;
+    }
+    ul {
+      margin-top: 0;
+    }
+    .actions {
+      margin-top: 18px;
+    }
+    .actions a {
+      color: #ffb347;
+      text-decoration: none;
+    }
+    .actions a:hover {
+      text-decoration: underline;
+    }
+    .badge-legend {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 6px 0 12px;
+    }
+    .badge-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 14px;
+    }
+    .badge-mark {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      line-height: 1;
+      color: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .badge-mark-bronze {
+      background: #cd7f32;
+    }
+    .badge-mark-silver {
+      background: #c0c0c0;
+    }
+    .badge-mark-gold {
+      background: #ffd700;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <h1>Как работи приложението</h1>
+    <p>Правилата и условията остават непроменени. Запазва се икономическата философия на платформата и няма да бъде променяна до достигане на пълния добив от 102 400 000 000 Clickers.</p>
+
+    <h2>1. Вход и регистрация</h2>
+    <p>Влизаш с потребителско име и парола. При регистрация приемаш Общите условия и влизаш в симулация на пазар, в който добивът е активност, а стойността се формира от общото предлагане. В рамките на платформата не се извършват реални парични разплащания.</p>
+
+    <h2>2. Основна игра</h2>
+    <p>В главния екран въртиш колелото и трупаш Clickers. Механиката имитира крипто добив: извличаш виртуален актив чрез действие, а резултатът се записва в акаунта ти.</p>
+
+    <h2>3. Процент от тотала</h2>
+    <p>Системата показва какъв процент от всички Clickers в платформата притежаваш в момента. Това е твоят дял от „циркулиращото предлагане“ и се променя динамично според добива на всички потребители. Значката се сменя според този дял: bronze при дял под 5%, silver при дял от 5% до под 10%, gold при дял 10% или повече.</p>
+    <div class="badge-legend" aria-label="Нива на значките">
+      <span class="badge-chip"><span class="badge-mark badge-mark-bronze">★</span>значка бронз</span>
+      <span class="badge-chip"><span class="badge-mark badge-mark-silver">★</span>значка сребро</span>
+      <span class="badge-chip"><span class="badge-mark badge-mark-gold">★</span>значка злато</span>
+    </div>
+
+    <h2>4. Прехвърляне на Clickers</h2>
+    <p>Можеш да изпращаш Clickers към други потребители. Така се имитира свободно пазарно предлагане на добити Clickers между участниците, а трансферите се записват в историята.</p>
+
+    <h2>5. Чат</h2>
+    <p>От менюто можеш да отвориш чата. Има глобален чат и лични съобщения, където можеш да координираш трансфери, стратегии за добив и пазарно поведение в общността. В чата може да се обсъждат количества за трансфери и да се правят пазарни предложения.</p>
+
+    <h2>6. Механизъм на добива</h2>
+    <p>Трудността на добива се повишава автоматично според общия брой Total Clickers в системата. Логиката е като при крипто „difficulty adjustment“:</p>
+    <ul>
+      <li>Ниво на трудност = колко прага са достигнати от тотала.</li>
+      <li>Праговете в кода са: 100M, 200M, 400M, 800M, 1.6B, 3.2B, 6.4B, 12.8B, 25.6B, 51.2B, 102.4B Total Clickers.</li>
+      <li><strong>За всеки нов праг на трудност ти трябва още 1 тик повече за 1 Clicker</strong>.</li>
+      <li>Реално това значи: на ниво 0 получаваш 1 Clicker на всеки тик, на ниво 1 - 1 Clicker на всеки 2 тика, на ниво 2 - 1 на всеки 3 тика и т.н.</li>
+      <li>Системата буферира тиковете и изплаща натрупаната награда при достигане на делителя, така че темпото става по-бавно с растящия тотал.</li>
+    </ul>
+    <h2>7. Сигурност</h2>
+    <p>Платформата използва защити на ниво акаунт и сървър, за да пази честна игра и стабилна работа:</p>
+    <ul>
+      <li>Ограничения за дължина на потребителско име и парола.</li>
+      <li>Ограничения за честота на заявки и защита при подозрителна активност.</li>
+      <li>Контрол на скоростта и темпото при въртене (включително при дълги равномерни серии) - мярка против роботизирано въртене.</li>
+      <li>Сесии с контрол на достъпа и автоматично изтичане.</li>
+      <li>Запис на събития за сигурност при опити за злоупотреба.</li>
+    </ul>
+    <p>При нарушение достъпът може да бъде ограничен.</p>
+
+    <p class="actions"><a href="index.html">Назад към приложението</a></p>
+  </main>
+</body>
+</html>
+

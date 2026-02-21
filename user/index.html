@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clicker Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section id="authView" class="card">
+      <h1 class="title">Clicker</h1>
+      <p class="subtitle">&#1042;&#1083;&#1077;&#1079; &#1074; &#1072;&#1082;&#1072;&#1091;&#1085;&#1090;&#1072; &#1089;&#1080;, &#1079;&#1072; &#1076;&#1072; &#1080;&#1075;&#1088;&#1072;&#1077;&#1096;.</p>
+
+      <div class="mode-switch" role="tablist" aria-label="&#1056;&#1077;&#1078;&#1080;&#1084; &#1085;&#1072; &#1092;&#1086;&#1088;&#1084;&#1072;">
+        <button id="loginTab" class="mode-button active" type="button" role="tab" aria-selected="true">&#1042;&#1093;&#1086;&#1076;</button>
+        <button id="registerTab" class="mode-button" type="button" role="tab" aria-selected="false">&#1057;&#1098;&#1079;&#1076;&#1072;&#1081; &#1072;&#1082;&#1072;&#1091;&#1085;&#1090;</button>
+      </div>
+
+      <form id="authForm" class="auth-form">
+        <label class="field-label" for="usernameInput">&#1055;&#1086;&#1090;&#1088;&#1077;&#1073;&#1080;&#1090;&#1077;&#1083;&#1089;&#1082;&#1086; &#1080;&#1084;&#1077;</label>
+        <input id="usernameInput" class="field-input" name="username" type="text" minlength="3" required />
+
+        <label class="field-label" for="passwordInput">&#1055;&#1072;&#1088;&#1086;&#1083;&#1072;</label>
+        <input id="passwordInput" class="field-input" name="password" type="password" minlength="4" required />
+
+        <label id="confirmPasswordLabel" class="field-label hidden" for="confirmPasswordInput">&#1055;&#1086;&#1074;&#1090;&#1086;&#1088;&#1080; &#1087;&#1072;&#1088;&#1086;&#1083;&#1072;</label>
+        <input id="confirmPasswordInput" class="field-input hidden" name="confirmPassword" type="password" minlength="4" />
+
+        <button id="submitAuth" class="primary-button" type="submit">&#1042;&#1093;&#1086;&#1076;</button>
+        <p id="authMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="appView" class="app hidden">
+      <header class="topbar">
+        <div class="total-counter" aria-live="polite">
+          <span class="total-counter-label">Total Clickers</span>
+          <div class="total-counter-line">
+            <svg class="total-clicker-symbol" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <circle cx="16" cy="16" r="11.5" />
+              <line x1="6.1" y1="22.36" x2="22.36" y2="6.1" />
+              <line x1="9.64" y1="25.9" x2="25.9" y2="9.64" />
+            </svg>
+            <strong id="totalClickersValue" class="total-counter-value">0</strong>
+          </div>
+        </div>
+        <div class="transfer-controls">
+          <div class="ownership-panel">
+            <div class="ownership-share-line">
+              <span id="ownershipBadge" class="rank-badge rank-badge--inline rank-badge--bronze" aria-hidden="true"></span>
+              <div id="ownershipShareText" class="ownership-share-text">Притежавам 0,00% от тотала</div>
+            </div>
+          </div>
+          <button id="transferPageButton" class="ghost-button" type="button">&#1055;&#1088;&#1077;&#1093;&#1074;&#1098;&#1088;&#1083;&#1080; Clickers</button>
+        </div>
+        <div class="user-controls">
+          <strong class="current-user">
+            <span class="current-user-label">&#1047;&#1076;&#1088;&#1072;&#1074;&#1077;&#1081;,</span>
+            <span id="currentUserName"></span>
+          </strong>
+          <div class="user-menu">
+            <button
+              id="userMenuButton"
+              class="user-menu-button"
+              type="button"
+              aria-label="&#1055;&#1086;&#1090;&#1088;&#1077;&#1073;&#1080;&#1090;&#1077;&#1083;&#1089;&#1082;&#1086; &#1084;&#1077;&#1085;&#1102;"
+              aria-expanded="false"
+              aria-controls="userMenuDropdown"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <div id="userMenuDropdown" class="user-menu-dropdown hidden" role="menu">
+              <button id="chatHubButton" class="user-menu-item" type="button" role="menuitem">&#1063;&#1072;&#1090; <span id="chatHubUnreadDot" class="unread-dot hidden" aria-hidden="true"></span></button>
+              <button id="logoutButton" class="user-menu-item" type="button" role="menuitem">&#1048;&#1079;&#1093;&#1086;&#1076;</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="wheel-wrap">
+        <div class="counter" aria-live="polite">
+          <div class="counter-value">
+            <svg class="clicker-symbol" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <circle cx="16" cy="16" r="11.5" />
+              <line x1="6.1" y1="22.36" x2="22.36" y2="6.1" />
+              <line x1="9.64" y1="25.9" x2="25.9" y2="9.64" />
+            </svg>
+            <span id="clickerValue">0</span>
+          </div>
+          <div class="counter-name">Clickers</div>
+        </div>
+        <div id="wheel" class="wheel" role="slider" aria-label="&#1059;&#1089;&#1087;&#1086;&#1082;&#1086;&#1103;&#1074;&#1072;&#1097;&#1086; &#1082;&#1086;&#1083;&#1077;&#1083;&#1086;">
+          <span id="wheelRankBadge" class="rank-badge rank-badge--wheel rank-badge--bronze" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Чат</title>
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+  <main class="chat-page">
+    <section class="chat-shell">
+      <header class="topbar">
+        <button id="backButton" class="ghost-button" type="button">Назад</button>
+      </header>
+
+      <section class="tabs" role="tablist" aria-label="Тип чат">
+        <button id="globalTabButton" class="tab-button" type="button" role="tab" aria-selected="true">Общ чат</button>
+        <button id="privateTabButton" class="tab-button" type="button" role="tab" aria-selected="false">Личен чат <span id="privateTabUnreadDot" class="unread-dot hidden" aria-hidden="true"></span></button>
+      </section>
+
+      <section id="globalPanel" class="chat-panel" role="tabpanel">
+        <section id="globalMessages" class="messages-box" aria-live="polite"></section>
+        <form id="globalForm" class="message-form">
+          <input id="globalInput" class="message-input" type="text" maxlength="500" placeholder="Напиши съобщение..." autocomplete="off" required />
+          <button id="globalSendButton" class="primary-button" type="submit">Изпрати</button>
+        </form>
+        <p id="globalStatus" class="status-message" aria-live="polite"></p>
+      </section>
+
+      <section id="privatePanel" class="chat-panel hidden" role="tabpanel">
+        <section class="private-layout">
+          <aside class="threads-panel">
+            <label class="unread-filter">
+              <input id="unreadOnlyCheckbox" type="checkbox" />
+              <span>Непрочетени</span>
+            </label>
+            <input id="threadsSearch" class="threads-search" type="text" placeholder="Търси потребител..." autocomplete="off" />
+            <div id="threadsList" class="threads-list" aria-live="polite"></div>
+          </aside>
+
+          <section class="conversation-panel">
+            <div class="conversation-header">
+              <span id="conversationTitle" class="conversation-title">Избери потребител</span>
+            </div>
+            <section id="privateMessages" class="messages-box" aria-live="polite"></section>
+            <form id="privateForm" class="message-form">
+              <input id="privateInput" class="message-input" type="text" maxlength="500" placeholder="Напиши съобщение..." autocomplete="off" required />
+              <button id="privateSendButton" class="primary-button" type="submit">Изпрати</button>
+            </form>
+            <p id="privateStatus" class="status-message" aria-live="polite"></p>
+          </section>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script src="chat.js"></script>
+</body>
+</html>

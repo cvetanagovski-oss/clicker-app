@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Частен чат</title>
+  <link rel="stylesheet" href="private-chat.css" />
+</head>
+<body>
+  <main class="chat-page">
+    <section class="chat-shell">
+      <header class="topbar">
+        <button id="backButton" class="ghost-button" type="button">Назад</button>
+      </header>
+
+      <section class="chat-layout">
+        <aside class="threads-panel">
+          <h1 class="panel-title">Частен чат</h1>
+          <input id="threadsSearch" class="threads-search" type="text" placeholder="Търси потребител..." autocomplete="off" />
+          <div id="threadsList" class="threads-list" aria-live="polite"></div>
+        </aside>
+
+        <section class="conversation-panel">
+          <div class="conversation-header">
+            <span id="conversationTitle" class="conversation-title">Избери потребител</span>
+          </div>
+          <section id="messagesList" class="messages-list" aria-live="polite"></section>
+          <form id="messageForm" class="message-form">
+            <input id="messageInput" class="message-input" type="text" maxlength="500" placeholder="Напиши съобщение..." autocomplete="off" required />
+            <button id="sendButton" class="primary-button" type="submit">Изпрати</button>
+          </form>
+          <p id="statusMessage" class="status-message" aria-live="polite"></p>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <script src="private-chat.js"></script>
+</body>
+</html>

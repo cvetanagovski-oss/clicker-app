@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Общ чат</title>
+  <link rel="stylesheet" href="global-chat.css" />
+</head>
+<body>
+  <main class="chat-page">
+    <section class="chat-shell">
+      <header class="chat-topbar">
+        <button id="backButton" class="ghost-button" type="button">Назад</button>
+      </header>
+
+      <h1 class="chat-title">Общ чат</h1>
+
+      <section id="chatMessages" class="chat-messages" aria-live="polite"></section>
+
+      <form id="chatForm" class="chat-form">
+        <input
+          id="chatInput"
+          class="chat-input"
+          type="text"
+          maxlength="500"
+          placeholder="Напиши съобщение..."
+          autocomplete="off"
+          required
+        />
+        <button id="sendButton" class="primary-button" type="submit">Изпрати</button>
+      </form>
+      <p id="chatMessage" class="status-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="global-chat.js"></script>
+</body>
+</html>

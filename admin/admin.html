@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clicker Admin</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <main class="page">
+    <section id="adminLogin" class="card">
+      <h1>Admin</h1>
+      <p class="muted">&#1042;&#1098;&#1074;&#1077;&#1076;&#1080; &#1072;&#1076;&#1084;&#1080;&#1085; &#1087;&#1072;&#1088;&#1086;&#1083;&#1072;.</p>
+      <form id="adminLoginForm" class="grid">
+        <label for="adminPassword">&#1055;&#1072;&#1088;&#1086;&#1083;&#1072;</label>
+        <input id="adminPassword" type="password" required />
+        <button type="submit">&#1042;&#1093;&#1086;&#1076;</button>
+        <p id="adminLoginMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="adminPanel" class="card hidden">
+      <header class="panel-head">
+        <h2>Администратор</h2>
+        <button id="adminLogout" class="ghost" type="button">&#1048;&#1079;&#1093;&#1086;&#1076;</button>
+      </header>
+
+      <div class="actions">
+        <button id="refreshData" type="button">&#1054;&#1073;&#1085;&#1086;&#1074;&#1080;</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>User</th>
+              <th>Clickers</th>
+              <th>&#1044;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1103;</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody"></tbody>
+        </table>
+      </div>
+
+      <h3 class="section-title">Подозрителни събития</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Време</th>
+              <th>Потребител</th>
+              <th>IP</th>
+              <th>Причина</th>
+              <th>Детайли</th>
+            </tr>
+          </thead>
+          <tbody id="suspiciousEventsBody"></tbody>
+        </table>
+      </div>
+
+      <h3 class="section-title">&#1048;&#1089;&#1090;&#1086;&#1088;&#1080;&#1103; &#1085;&#1072; &#1090;&#1088;&#1072;&#1085;&#1079;&#1072;&#1082;&#1094;&#1080;&#1080;&#1090;&#1077;</h3>
+      <div id="adminTransfersList" class="admin-transfers-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
+
